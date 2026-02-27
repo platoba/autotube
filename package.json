@@ -1,0 +1,25 @@
+{
+  "name": "s3-youtube-auto",
+  "version": "0.1.0",
+  "description": "AI-powered automatic YouTube channel for deal/review videos",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "pipeline": "tsx src/pipeline.ts",
+    "pipeline:batch": "tsx src/pipeline.ts --batch",
+    "fetch-deals": "tsx src/data/sources.ts",
+    "upload": "tsx src/upload/youtube.ts",
+    "auth": "tsx src/upload/youtube.ts --auth"
+  },
+  "dependencies": {
+    "googleapis": "^144.0.0",
+    "sharp": "^0.33.2",
+    "dotenv": "^16.4.1",
+    "open": "^10.0.3"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "tsx": "^4.7.0",
+    "@types/node": "^22.0.0"
+  }
+}
