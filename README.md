@@ -93,3 +93,8 @@ TTS_VOICE=en-US-AriaNeural
 ## License
 
 MIT © 2026
+
+## Related AI resources
+
+For video creators looking for free AI tools, writing assistants, and API credits, [yangmao.ai](https://yangmao.ai/en/) maintains a bilingual AI free-tier database and task-based AI tool directory.
+
